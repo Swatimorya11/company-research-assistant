@@ -1,0 +1,25 @@
+{
+  "name": "company-research-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered Company Research Assistant — crawls company websites, researches with Serper.dev, reasons with OpenRouter, finds competitors, and generates a downloadable PDF report.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "cheerio": "1.0.0-rc.12",
+    "pdfkit": "0.15.0",
+    "node-fetch": "2.7.0",
+    "form-data": "4.0.0"
+  },
+  "devDependencies": {
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.5"
+  }
+}
